@@ -48,9 +48,9 @@ export default function UpdatesPage() {
           <h2 className="text-xl font-black">🗓️ Nov 29: republished again, event now runs until Dec 4</h2>
         </div>
         <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
-          Hole Fishing was republished on <strong>Nov 29 at 14:08 UTC</strong>, about 50 minutes before the{' '}
+          Hole Fishing was republished on <strong>Nov 29 at 14:08 UTC</strong>, then again at <strong>14:55 UTC</strong>, just before the{' '}
           <strong>&quot;UPDATE + ADMIN ABUSE&quot;</strong> event opens at 15:00 UTC. The Roblox events listing now shows it running until{' '}
-          <strong>Fri, Dec 4 at 16:00 UTC</strong>. That&apos;s longer than the usual one-day window. The title is still [🐟UPDATE] and the subtitle is still &quot;New rods, fish and more!&quot;
+          <strong>Fri, Dec 4 at 16:00 UTC</strong>. That&apos;s longer than the usual one-day window. The Roblox title changed from [🐟UPDATE] back to <strong>[NOW]</strong>. The events subtitle is still &quot;New rods, fish and more!&quot;
         </p>
         <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
           We don&apos;t have a confirmed list of what changed. We&apos;ll add new rods and fish once we see them in footage.
