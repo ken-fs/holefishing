@@ -45,6 +45,26 @@ export default function UpdatesPage() {
       <article className="mb-8 p-5 rounded-xl border border-cyan-300 dark:border-cyan-800 bg-cyan-50 dark:bg-cyan-950/20">
         <div className="flex items-center gap-2 mb-2">
           <span className="text-xs px-2 py-0.5 rounded-full bg-cyan-400/20 text-cyan-600 dark:text-cyan-400 font-bold uppercase border border-cyan-400/40">Live now</span>
+          <h2 className="text-xl font-black">🗓️ Nov 29: republished again, event now runs until Dec 4</h2>
+        </div>
+        <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
+          Hole Fishing was republished on <strong>Nov 29 at 14:08 UTC</strong>, about 50 minutes before the{' '}
+          <strong>&quot;UPDATE + ADMIN ABUSE&quot;</strong> event opens at 15:00 UTC. The Roblox events listing now shows it running until{' '}
+          <strong>Fri, Dec 4 at 16:00 UTC</strong>. That&apos;s longer than the usual one-day window. The title is still [🐟UPDATE] and the subtitle is still &quot;New rods, fish and more!&quot;
+        </p>
+        <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
+          We don&apos;t have a confirmed list of what changed. We&apos;ll add new rods and fish once we see them in footage.
+          Codes: the description has no code. Roblox Den (checked Nov 28) lists only 123CODE (Active) and HAPPYHALLOWEEN (marked &quot;Check&quot;). UrGameTips (updated Nov 4) still lists only &quot;Voltline&quot;, which we haven&apos;t added.
+          See <Link href="/codes" className="underline">Codes</Link>.
+        </p>
+        <p className="text-xs text-gray-500">
+          Sources: Roblox games API and virtual-events API for universe 9906378607, checked Nov 29, 2026; Roblox Den; UrGameTips.
+        </p>
+      </article>
+
+      <article className="mb-8 p-5 rounded-xl border border-gray-200 dark:border-gray-800">
+        <div className="flex items-center gap-2 mb-2">
+          <span className="text-xs px-2 py-0.5 rounded-full bg-cyan-400/20 text-cyan-600 dark:text-cyan-400 font-bold uppercase border border-cyan-400/40">Earlier</span>
           <h2 className="text-xl font-black">🗓️ Nov 22: game republished before UPDATE + ADMIN ABUSE</h2>
         </div>
         <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
