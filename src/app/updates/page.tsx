@@ -45,6 +45,26 @@ export default function UpdatesPage() {
       <article className="mb-8 p-5 rounded-xl border border-cyan-300 dark:border-cyan-800 bg-cyan-50 dark:bg-cyan-950/20">
         <div className="flex items-center gap-2 mb-2">
           <span className="text-xs px-2 py-0.5 rounded-full bg-cyan-400/20 text-cyan-600 dark:text-cyan-400 font-bold uppercase border border-cyan-400/40">Live now</span>
+          <h2 className="text-xl font-black">🗓️ Dec 6: new [🍀X2] title, event runs until Dec 9</h2>
+        </div>
+        <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
+          Hole Fishing was republished on <strong>Dec 6 at 22:35 UTC</strong>. The Roblox title is now <strong>[🍀X2] Hole Fishing</strong>.
+          The <strong>&quot;UPDATE + ADMIN ABUSE&quot;</strong> event opened Dec 6 at 15:00 UTC and runs until{' '}
+          <strong>Wed, Dec 9 at 16:00 UTC</strong>. The events subtitle is still &quot;New rods, fish and more!&quot;
+        </p>
+        <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
+          We don&apos;t have a confirmed list of what changed. The clover and X2 in the title hint at a luck or double-reward boost, but that&apos;s a guess. We&apos;ll add details once we see them in footage.
+          Codes: the description has no code. Roblox Den (checked Dec 6) lists 123CODE (Active) and HAPPYHALLOWEEN (marked &quot;Check&quot;). No new codes.
+          See <Link href="/codes" className="underline">Codes</Link>.
+        </p>
+        <p className="text-xs text-gray-500">
+          Sources: Roblox games API and virtual-events API for universe 9906378607, checked Dec 7, 2026; Roblox Den.
+        </p>
+      </article>
+
+      <article className="mb-8 p-5 rounded-xl border border-gray-200 dark:border-gray-800">
+        <div className="flex items-center gap-2 mb-2">
+          <span className="text-xs px-2 py-0.5 rounded-full bg-cyan-400/20 text-cyan-600 dark:text-cyan-400 font-bold uppercase border border-cyan-400/40">Earlier</span>
           <h2 className="text-xl font-black">🗓️ Nov 29: republished again, event now runs until Dec 4</h2>
         </div>
         <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
