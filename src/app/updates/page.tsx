@@ -6,7 +6,7 @@ import { generateSEOMetadata, generateBreadcrumbSchema, getCurrentDateString } f
 export const metadata: Metadata = generateSEOMetadata({
   title: `Hole Fishing Updates (${getCurrentDateString()}) — Patch Notes & Events`,
   description:
-    'Latest Hole Fishing updates: UPDATE + ADMIN ABUSE on Nov 8, the hourglass-title republish, HAPPYHALLOWEEN, 123CODE, and Travifish.',
+    'Hole Fishing Christmas update: XMAS + ADMIN ABUSE runs Dec 13–14. Check the UTC schedule, new rod and fish announcements, and code status.',
   keywords: ['hole fishing update', 'hole fishing new update', 'hole fishing admin abuse', 'hole fishing october update', 'hole fishing baits update', 'hole fishing patch notes'],
   path: '/updates',
 });
@@ -21,7 +21,7 @@ export default function UpdatesPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-10">
       <h1 className="text-3xl font-black mb-2">Hole Fishing Updates</h1>
-      <p className="text-gray-500 mb-8">Latest first. Checked {getCurrentDateString()}.</p>
+      <p className="text-gray-500 mb-8">Latest first. Checked Dec 13, 2026.</p>
 
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-10 text-center">
         <div className="p-4 rounded-xl border border-gray-200 dark:border-gray-800">
@@ -44,12 +44,28 @@ export default function UpdatesPage() {
 
       <article className="mb-8 p-5 rounded-xl border border-cyan-300 dark:border-cyan-800 bg-cyan-50 dark:bg-cyan-950/20">
         <div className="flex items-center gap-2 mb-2">
-          <span className="text-xs px-2 py-0.5 rounded-full bg-cyan-400/20 text-cyan-600 dark:text-cyan-400 font-bold uppercase border border-cyan-400/40">Live now</span>
-          <h2 className="text-xl font-black">🗓️ Dec 6: new [🍀X2] title, event runs until Dec 9</h2>
+          <span className="text-xs px-2 py-0.5 rounded-full bg-cyan-400/20 text-cyan-600 dark:text-cyan-400 font-bold uppercase border border-cyan-400/40">Latest</span>
+          <h2 className="text-xl font-black">🎅 Dec 13: Christmas update</h2>
         </div>
         <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
-          Hole Fishing was republished on <strong>Dec 6 at 22:35 UTC</strong>. The Roblox title is now <strong>[🍀X2] Hole Fishing</strong>.
-          The <strong>&quot;UPDATE + ADMIN ABUSE&quot;</strong> event opened Dec 6 at 15:00 UTC and runs until{' '}
+          XMAS + ADMIN ABUSE runs from <strong>Dec 13 at 15:00 UTC</strong> to <strong>Dec 14 at 16:00 UTC</strong>.
+          The event listing mentions new rods and fish but doesn&apos;t name them.
+        </p>
+        <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
+          Roblox changed the title to [🎅 CHRISTMAS] Hole Fishing in the 14:34 UTC update.
+          Neither the game description nor the group announced a Christmas code.
+          See the <Link href="/codes" className="underline">current codes</Link>.
+        </p>
+        <p className="text-xs text-gray-500">Sources: Roblox game, event and group listings, checked Dec 13, 2026.</p>
+      </article>
+
+      <article className="mb-8">
+        <div className="flex items-center gap-2 mb-2">
+          <h2 className="text-xl font-black">🗓️ Dec 6: [🍀X2] title and Dec 6–9 event</h2>
+        </div>
+        <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
+          Hole Fishing was republished on <strong>Dec 6 at 22:35 UTC</strong>. The Roblox title changed to <strong>[🍀X2] Hole Fishing</strong>.
+          The <strong>&quot;UPDATE + ADMIN ABUSE&quot;</strong> event opened Dec 6 at 15:00 UTC and ended on{' '}
           <strong>Wed, Dec 9 at 16:00 UTC</strong>. The events subtitle is still &quot;New rods, fish and more!&quot;
         </p>
         <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">
